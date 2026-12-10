@@ -231,4 +231,4 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 **Daniel Gregg Jr**
 - GitHub: [@sinCodes11](https://github.com/sinCodes11)
-- LinkedIn: [danielsin-1881ske89](https://linkedin.com/in/danielsin-1881ske89)
+- LinkedIn: [linkedin.com/in/daniel-sin-1881ske89](https://linkedin.com/in/daniel-sin-1881ske89)
